@@ -1,0 +1,20 @@
+// Titles (drawn by Chrome in the app's typeface), cut, grade-free assembly and sound. node video/edit.mjs [site address]
+import { chromium } from 'playwright-core'; import { readFileSync, mkdirSync } from 'node:fs'; import { spawnSync } from 'node:child_process'; import { SHOTS, BAR } from './shots.mjs';
+const site = process.argv[2] ?? 'monte-fitz-roy.vercel.app', T = {}; let t = 0; for (const s of SHOTS) { T[s.id] = [t, t += s.bars * BAR]; } const total = t;
+const small = (h) => `<p class="s">${h}</p>`, cards = [
+  { id: 'open', from: 1.2, to: 6.3, html: '<div class="a"><h1>Monte Fitz Roy</h1><h2>Cerro Chaltén, Patagonia</h2></div>' },
+  { id: 'lake', html: small('Real elevation and satellite data') }, { id: 'wall', html: small('Rock walls shaped from photographs') }, { id: 'forest', html: small('Forests where they really grow') },
+  { id: 'lapse', html: small('Any hour of the day') }, { id: 'torre', html: small('Cerro Torre') },
+  { id: 'data', html: small('<i style="background:#74c6da"></i>Satellite radar<i style="background:#d9cf6c"></i>Corrected<i style="background:#e2655c"></i>Rebuilt from photographs') },
+  { id: 'orbit', html: small('Three.js, GLSL and TypeScript, in the browser') },
+  { id: 'end', from: T.end[0] + .35, to: total + 1, html: `<div class="a"><h1>Explore it yourself</h1><h2>${site}</h2></div>` } ];
+mkdirSync('video/out/t', { recursive: true }); const font = readFileSync('public/fonts/ChaltenSans.woff2').toString('base64'), b = await chromium.launch({ channel: 'chrome', headless: true }), p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+for (const c of cards) { await p.setContent(`<style>@font-face{font-family:C;src:url(data:font/woff2;base64,${font});font-weight:200 900;font-stretch:75% 125%}*{margin:0}body{color:#fff;font-family:C;text-shadow:0 1px 3px rgb(8 16 28/.55),0 0 34px rgb(8 16 28/.5)}.a{position:absolute;left:96px;bottom:92px}h1{font-size:104px;font-weight:720;letter-spacing:-.02em;line-height:1.02}h2{font-size:46px;font-weight:380;margin-top:12px}.s{position:absolute;left:96px;bottom:84px;font-size:50px;font-weight:640}body::before{content:'';position:absolute;inset:auto 0 0 0;height:420px;background:linear-gradient(transparent,rgb(8 16 28/.62))}i{display:inline-block;width:30px;height:30px;outline:3px solid #fff;margin:0 14px 0 44px;vertical-align:-2px}i:first-child{margin-left:0}</style>${c.html}`);
+  await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: `video/out/t/${c.id}.png`, omitBackground: true }); const [a, z] = T[c.id] ?? []; c.from ??= a + .12; c.to ??= z - .12; }
+await b.close();
+const n = SHOTS.length, args = ['-y', '-loglevel', 'error', '-stats']; for (const s of SHOTS) args.push('-i', `video/out/${s.id}.mp4`); for (const c of cards) args.push('-loop', '1', '-framerate', '60', '-t', String(total), '-i', `video/out/t/${c.id}.png`); args.push('-i', 'video/out/music.wav');
+let g = SHOTS.map((_, i) => `[${i}:v]setpts=PTS-STARTPTS[v${i}]`).join(';') + ';' + SHOTS.map((_, i) => `[v${i}]`).join('') + `concat=n=${n}:v=1:a=0,fade=in:0:45,fade=out:st=${total - 1}:d=1[b0]`;
+cards.forEach((c, i) => { const d = c.id === 'open' || c.id === 'end' ? .7 : .22; g += `;[${n + i}:v]format=rgba,fade=in:st=${c.from}:d=${d}:alpha=1` + (c.to < total ? `,fade=out:st=${c.to - d}:d=${d}:alpha=1` : '') + (c.id === 'end' ? `,fade=out:st=${total - .8}:d=0.8:alpha=1` : '') + `[t${i}];[b${i}][t${i}]overlay=enable='between(t,${c.from},${c.to})'[b${i + 1}]`; });
+g += `;[b${cards.length}]format=yuv420p[v];[${n + cards.length}:a]loudnorm=I=-14:TP=-1.2:LRA=11,aresample=48000[a]`;
+args.push('-filter_complex', g, '-map', '[v]', '-map', '[a]', '-t', String(total), '-r', '60', '-c:v', 'libx264', '-preset', 'fast', '-crf', '20', '-maxrate', '24M', '-bufsize', '40M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', 'video/fitz-roy-demo.mp4');
+const r = spawnSync('ffmpeg', args, { stdio: ['ignore', 'inherit', 'inherit'] }); process.exit(r.status ?? 1);
