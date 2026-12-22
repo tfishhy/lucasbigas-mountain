@@ -1,0 +1,1096 @@
+{
+ "heights": {
+  "far": {
+   "n": 2048,
+   "min": 190.5,
+   "max": 3482.799560546875
+  },
+  "mid": {
+   "n": 4096,
+   "min": 389.4767958011871,
+   "max": 3402.243408203125
+  },
+  "core": {
+   "n": 4096,
+   "min": 666.2470092773438,
+   "max": 3404.76708984375
+  }
+ },
+ "lakes": [
+  {
+   "id": "lake1",
+   "name": "Laguna Cóndor",
+   "level": 439.5,
+   "minX": 6800.0,
+   "maxX": 7875.0,
+   "minZ": -9315.0,
+   "maxZ": -7405.0,
+   "area": 1191550,
+   "color": [
+    0.05,
+    0.15,
+    0.18
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake2",
+   "name": "",
+   "level": 680.11,
+   "minX": 8825.0,
+   "maxX": 9080.0,
+   "minZ": -8305.0,
+   "maxZ": -8040.0,
+   "area": 22425,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake3",
+   "name": "",
+   "level": 440.7,
+   "minX": 7870.0,
+   "maxX": 8220.0,
+   "minZ": -8025.0,
+   "maxZ": -7350.0,
+   "area": 63800,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake4",
+   "name": "",
+   "level": 833.61,
+   "minX": -1885.0,
+   "maxX": -1535.0,
+   "minZ": -7850.0,
+   "maxZ": -7450.0,
+   "area": 70850,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake5",
+   "name": "",
+   "level": 699.4,
+   "minX": -3875.0,
+   "maxX": -3295.0,
+   "minZ": -7260.0,
+   "maxZ": -6680.0,
+   "area": 84125,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake6",
+   "name": "",
+   "level": 619.55,
+   "minX": 9165.0,
+   "maxX": 9390.0,
+   "minZ": -6895.0,
+   "maxZ": -6620.0,
+   "area": 19500,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake7",
+   "name": "",
+   "level": 557.64,
+   "minX": 5200.0,
+   "maxX": 5420.0,
+   "minZ": -6885.0,
+   "maxZ": -6520.0,
+   "area": 31275,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake8",
+   "name": "",
+   "level": 611.0,
+   "minX": -3280.0,
+   "maxX": -2290.0,
+   "minZ": -6830.0,
+   "maxZ": -6395.0,
+   "area": 215325,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake9",
+   "name": "",
+   "level": 591.31,
+   "minX": -1525.0,
+   "maxX": -1315.0,
+   "minZ": -6780.0,
+   "maxZ": -6665.0,
+   "area": 4500,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake10",
+   "name": "Laguna Azul",
+   "level": 569.0,
+   "minX": 4345.0,
+   "maxX": 5205.0,
+   "minZ": -6780.0,
+   "maxZ": -5600.0,
+   "area": 531775,
+   "color": [
+    0.05,
+    0.2,
+    0.24
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake11",
+   "name": "",
+   "level": 612.64,
+   "minX": -2470.0,
+   "maxX": -2330.0,
+   "minZ": -6765.0,
+   "maxZ": -6610.0,
+   "area": 5225,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake12",
+   "name": "",
+   "level": 457.03,
+   "minX": 7975.0,
+   "maxX": 8160.0,
+   "minZ": -6605.0,
+   "maxZ": -6395.0,
+   "area": 10575,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake13",
+   "name": "",
+   "level": 548.0,
+   "minX": -1405.0,
+   "maxX": 1205.0,
+   "minZ": -6590.0,
+   "maxZ": -5480.0,
+   "area": 1014700,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake14",
+   "name": "",
+   "level": 440.74,
+   "minX": 8605.0,
+   "maxX": 8850.0,
+   "minZ": -6145.0,
+   "maxZ": -5925.0,
+   "area": 4975,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake15",
+   "name": "",
+   "level": 545.22,
+   "minX": 10155.0,
+   "maxX": 10270.0,
+   "minZ": -6130.0,
+   "maxZ": -5970.0,
+   "area": 4000,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake16",
+   "name": "",
+   "level": 437.0,
+   "minX": 8735.0,
+   "maxX": 8965.0,
+   "minZ": -5650.0,
+   "maxZ": -4970.0,
+   "area": 66100,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake17",
+   "name": "",
+   "level": 547.85,
+   "minX": 9375.0,
+   "maxX": 9520.0,
+   "minZ": -5650.0,
+   "maxZ": -5405.0,
+   "area": 8775,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake18",
+   "name": "",
+   "level": 459.7,
+   "minX": 10120.0,
+   "maxX": 10270.0,
+   "minZ": -5210.0,
+   "maxZ": -5080.0,
+   "area": 5025,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake19",
+   "name": "",
+   "level": 456.15,
+   "minX": 5600.0,
+   "maxX": 5850.0,
+   "minZ": -5070.0,
+   "maxZ": -4775.0,
+   "area": 24450,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake20",
+   "name": "Laguna Pollone",
+   "level": 734.99,
+   "minX": -795.0,
+   "maxX": -530.0,
+   "minZ": -4820.0,
+   "maxZ": -4320.0,
+   "area": 44700,
+   "color": [
+    0.2,
+    0.42,
+    0.4
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake21",
+   "name": "",
+   "level": 440.63,
+   "minX": 9015.0,
+   "maxX": 9250.0,
+   "minZ": -4695.0,
+   "maxZ": -4560.0,
+   "area": 9075,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake22",
+   "name": "",
+   "level": 436.84,
+   "minX": 9815.0,
+   "maxX": 9995.0,
+   "minZ": -3775.0,
+   "maxZ": -3580.0,
+   "area": 9700,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake23",
+   "name": "",
+   "level": 1487.7,
+   "minX": 700.0,
+   "maxX": 920.0,
+   "minZ": -2895.0,
+   "maxZ": -2745.0,
+   "area": 7350,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake24",
+   "name": "",
+   "level": 1314.64,
+   "minX": 4020.0,
+   "maxX": 4195.0,
+   "minZ": -2860.0,
+   "maxZ": -2665.0,
+   "area": 9950,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake25",
+   "name": "",
+   "level": 1471.54,
+   "minX": 895.0,
+   "maxX": 1200.0,
+   "minZ": -2800.0,
+   "maxZ": -2515.0,
+   "area": 42525,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake26",
+   "name": "",
+   "level": 1129.57,
+   "minX": 8370.0,
+   "maxX": 8510.0,
+   "minZ": -1160.0,
+   "maxZ": -975.0,
+   "area": 5850,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake27",
+   "name": "Laguna Piedras Blancas",
+   "level": 638.5,
+   "minX": 4820.0,
+   "maxX": 6155.0,
+   "minZ": -1100.0,
+   "maxZ": -520.0,
+   "area": 475275,
+   "color": [
+    0.24,
+    0.42,
+    0.4
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "lake28",
+   "name": "",
+   "level": 1062.7,
+   "minX": 8750.0,
+   "maxX": 8890.0,
+   "minZ": -630.0,
+   "maxZ": -485.0,
+   "area": 4875,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake29",
+   "name": "",
+   "level": 1059.72,
+   "minX": 8950.0,
+   "maxX": 9155.0,
+   "minZ": -340.0,
+   "maxZ": -90.0,
+   "area": 18275,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake30",
+   "name": "Laguna de los Tres",
+   "level": 1178.88,
+   "minX": 3330.0,
+   "maxX": 3625.0,
+   "minZ": 590.0,
+   "maxZ": 880.0,
+   "area": 28225,
+   "color": [
+    0.1,
+    0.42,
+    0.46
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake31",
+   "name": "Laguna de los Tres",
+   "level": 1161.5,
+   "minX": 3565.0,
+   "maxX": 4225.0,
+   "minZ": 600.0,
+   "maxZ": 1210.0,
+   "area": 176850,
+   "color": [
+    0.1,
+    0.42,
+    0.46
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake32",
+   "name": "",
+   "level": 726.74,
+   "minX": 6470.0,
+   "maxX": 6625.0,
+   "minZ": 1245.0,
+   "maxZ": 1395.0,
+   "area": 6925,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake33",
+   "name": "Laguna Sucia",
+   "level": 879.0,
+   "minX": 2275.0,
+   "maxX": 3815.0,
+   "minZ": 1265.0,
+   "maxZ": 1950.0,
+   "area": 624325,
+   "color": [
+    0.07,
+    0.33,
+    0.42
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake34",
+   "name": "",
+   "level": 724.66,
+   "minX": 6590.0,
+   "maxX": 6775.0,
+   "minZ": 1320.0,
+   "maxZ": 1505.0,
+   "area": 9975,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake35",
+   "name": "",
+   "level": 724.85,
+   "minX": 6660.0,
+   "maxX": 6840.0,
+   "minZ": 1430.0,
+   "maxZ": 1600.0,
+   "area": 6500,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake36",
+   "name": "",
+   "level": 722.86,
+   "minX": 6870.0,
+   "maxX": 6985.0,
+   "minZ": 1500.0,
+   "maxZ": 1685.0,
+   "area": 4575,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake37",
+   "name": "Laguna Madre",
+   "level": 730.0,
+   "minX": 5985.0,
+   "maxX": 6545.0,
+   "minZ": 2265.0,
+   "maxZ": 3645.0,
+   "area": 310125,
+   "color": [
+    0.05,
+    0.17,
+    0.19
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake38",
+   "name": "",
+   "level": 1495.05,
+   "minX": 3400.0,
+   "maxX": 3750.0,
+   "minZ": 2995.0,
+   "maxZ": 3285.0,
+   "area": 35450,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake39",
+   "name": "",
+   "level": 721.96,
+   "minX": 8630.0,
+   "maxX": 8790.0,
+   "minZ": 3365.0,
+   "maxZ": 3515.0,
+   "area": 5525,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake40",
+   "name": "",
+   "level": 749.5,
+   "minX": 7105.0,
+   "maxX": 8280.0,
+   "minZ": 3400.0,
+   "maxZ": 4535.0,
+   "area": 584025,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake41",
+   "name": "",
+   "level": 725.08,
+   "minX": 8985.0,
+   "maxX": 9120.0,
+   "minZ": 3470.0,
+   "maxZ": 3635.0,
+   "area": 5400,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake42",
+   "name": "Laguna Hija",
+   "level": 744.0,
+   "minX": 6215.0,
+   "maxX": 6715.0,
+   "minZ": 3650.0,
+   "maxZ": 4380.0,
+   "area": 199775,
+   "color": [
+    0.05,
+    0.16,
+    0.18
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake43",
+   "name": "",
+   "level": 1377.34,
+   "minX": 3920.0,
+   "maxX": 4060.0,
+   "minZ": 3770.0,
+   "maxZ": 3970.0,
+   "area": 6625,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake44",
+   "name": "Laguna Nieta",
+   "level": 745.61,
+   "minX": 6615.0,
+   "maxX": 6795.0,
+   "minZ": 4275.0,
+   "maxZ": 4460.0,
+   "area": 12625,
+   "color": [
+    0.05,
+    0.16,
+    0.18
+   ],
+   "turbidity": 0.35
+  },
+  {
+   "id": "lake45",
+   "name": "",
+   "level": 1287.77,
+   "minX": -7980.0,
+   "maxX": -7710.0,
+   "minZ": 4610.0,
+   "maxZ": 4795.0,
+   "area": 9550,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake46",
+   "name": "",
+   "level": 754.3,
+   "minX": 7420.0,
+   "maxX": 7590.0,
+   "minZ": 4680.0,
+   "maxZ": 4885.0,
+   "area": 9875,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake47",
+   "name": "",
+   "level": 754.45,
+   "minX": 7525.0,
+   "maxX": 7705.0,
+   "minZ": 4725.0,
+   "maxZ": 4890.0,
+   "area": 7850,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake48",
+   "name": "",
+   "level": 756.93,
+   "minX": 7265.0,
+   "maxX": 7620.0,
+   "minZ": 4920.0,
+   "maxZ": 5220.0,
+   "area": 42150,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake49",
+   "name": "Laguna Torre",
+   "level": 634.0,
+   "minX": 1965.0,
+   "maxX": 3850.0,
+   "minZ": 5185.0,
+   "maxZ": 6770.0,
+   "area": 1404200,
+   "color": [
+    0.36,
+    0.4,
+    0.33
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "lake50",
+   "name": "",
+   "level": 727.19,
+   "minX": 8705.0,
+   "maxX": 8900.0,
+   "minZ": 5620.0,
+   "maxZ": 5760.0,
+   "area": 7325,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake51",
+   "name": "",
+   "level": 673.81,
+   "minX": 8275.0,
+   "maxX": 8520.0,
+   "minZ": 6075.0,
+   "maxZ": 6335.0,
+   "area": 27400,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake52",
+   "name": "",
+   "level": 562.42,
+   "minX": 9385.0,
+   "maxX": 9795.0,
+   "minZ": 6205.0,
+   "maxZ": 6605.0,
+   "area": 49950,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake53",
+   "name": "",
+   "level": 1156.57,
+   "minX": 2015.0,
+   "maxX": 2260.0,
+   "minZ": 8050.0,
+   "maxZ": 8420.0,
+   "area": 30325,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake54",
+   "name": "",
+   "level": 1206.96,
+   "minX": -205.0,
+   "maxX": 10.0,
+   "minZ": 9015.0,
+   "maxZ": 9160.0,
+   "area": 6575,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake55",
+   "name": "",
+   "level": 1038.31,
+   "minX": 275.0,
+   "maxX": 530.0,
+   "minZ": 9280.0,
+   "maxZ": 9460.0,
+   "area": 16250,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "lake56",
+   "name": "",
+   "level": 970.85,
+   "minX": 7815.0,
+   "maxX": 7975.0,
+   "minZ": 9305.0,
+   "maxZ": 9480.0,
+   "area": 6700,
+   "color": [
+    0.06,
+    0.18,
+    0.2
+   ],
+   "turbidity": 0.3
+  },
+  {
+   "id": "far1",
+   "name": "",
+   "level": 435.0,
+   "minX": -6396,
+   "maxX": -4420,
+   "minZ": -32828,
+   "maxZ": -31268,
+   "area": 989184,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far2",
+   "name": "",
+   "level": 252.5,
+   "minX": 1028,
+   "maxX": 4220,
+   "minZ": -32828,
+   "maxZ": -29316,
+   "area": 3921920,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far9",
+   "name": "",
+   "level": 505.5,
+   "minX": 11652,
+   "maxX": 15932,
+   "minZ": -30940,
+   "maxZ": -20708,
+   "area": 9289728,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far19",
+   "name": "",
+   "level": 667.5,
+   "minX": 3268,
+   "maxX": 3932,
+   "minZ": -20572,
+   "maxZ": -19108,
+   "area": 370688,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far21",
+   "name": "",
+   "level": 654.0,
+   "minX": 3332,
+   "maxX": 5276,
+   "minZ": -19164,
+   "maxZ": -17508,
+   "area": 1207296,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far27",
+   "name": "",
+   "level": 705.5,
+   "minX": 3908,
+   "maxX": 5596,
+   "minZ": -14972,
+   "maxZ": -14276,
+   "area": 477184,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far29",
+   "name": "",
+   "level": 769.5,
+   "minX": 1668,
+   "maxX": 3388,
+   "minZ": -10620,
+   "maxZ": -9540,
+   "area": 683008,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far62",
+   "name": "Lago Viedma",
+   "level": 251.0,
+   "minX": 1732,
+   "maxX": 32828,
+   "minZ": 13828,
+   "maxZ": 32828,
+   "area": 271783936,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far87",
+   "name": "",
+   "level": 812.0,
+   "minX": -11580,
+   "maxX": -10788,
+   "minZ": 29220,
+   "maxZ": 30204,
+   "area": 360448,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far88",
+   "name": "",
+   "level": 378.0,
+   "minX": -5372,
+   "maxX": -868,
+   "minZ": 29220,
+   "maxZ": 32476,
+   "area": 4928512,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  },
+  {
+   "id": "far89",
+   "name": "",
+   "level": 319.0,
+   "minX": 356,
+   "maxX": 2268,
+   "minZ": 29860,
+   "maxZ": 31356,
+   "area": 1481728,
+   "color": [
+    0.25,
+    0.42,
+    0.43
+   ],
+   "turbidity": 0.8
+  }
+ ],
+ "provenance": {
+  "n": 1024
+ }
+}
