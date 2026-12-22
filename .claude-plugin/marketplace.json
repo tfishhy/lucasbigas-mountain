@@ -2,6 +2,6 @@
   "name": "lucasbigas-mountain",
   "owner": { "name": "tfishhy" },
   "plugins": [
-    { "name": "mountain-maker", "source": "./plugin", "description": "Name a mountain and Claude builds it as an explorable 3D website from free satellite data." }
+    { "name": "any-peak", "source": "./plugin", "description": "Name a mountain and Claude builds it as an explorable 3D website from free satellite data." }
   ]
 }

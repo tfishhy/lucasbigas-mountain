@@ -43,7 +43,7 @@ There is a Claude Code plugin for this. It takes a peak name and builds the scen
 
 ```
 /plugin marketplace add tfishhy/lucasbigas-mountain
-/plugin install mountain-maker@lucasbigas-mountain
+/plugin install any-peak@lucasbigas-mountain
 ```
 
 Then say "add Mount Assiniboine", or whichever peak you like. Without Claude: `python pipeline/mountain.py "Mount Assiniboine"`.

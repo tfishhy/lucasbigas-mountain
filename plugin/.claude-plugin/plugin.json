@@ -1,5 +1,5 @@
 {
-  "name": "mountain-maker",
+  "name": "any-peak",
   "version": "0.1.0",
   "description": "Name a mountain and Claude builds it as an explorable 3D website from free satellite data.",
   "author": { "name": "tfishhy" },
