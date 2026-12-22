@@ -1,0 +1,20 @@
+// Emulated phone (touch, coarse pointer), automatic quality, full screen and context loss. node tools/devices.mjs <outdir> [url]
+import { chromium } from 'playwright-core'; import { mkdirSync } from 'node:fs';
+const dir = process.argv[2] ?? 'shots/devices', url = process.argv[3] ?? 'http://localhost:4173/'; mkdirSync(dir, { recursive: true });
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=' + (process.env.ANGLE ?? 'd3d11'), '--ignore-gpu-blocklist', '--enable-gpu'] }); let bad = 0; const check = (n, ok, x = '') => { if (!ok) bad++; console.log(ok ? 'ok  ' : 'FAIL', n, x); };
+const open = async (o) => { const p = await (await b.newContext(o)).newPage(); p.on('pageerror', (e) => check('no page error', false, e.message)); p.on('console', (m) => { if (m.type() === 'error') check('no console error', false, m.text().slice(0, 300)); }); await p.goto(url + '?free'); await p.waitForFunction('window.engine?.loading.ready', null, { timeout: 90000 }); return p; };
+const phone = async () => {
+  const p = await open({ viewport: { width: 390, height: 844 }, screen: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true }), at = () => p.evaluate(() => engine.cam.position.toArray()); check('phone uses the light mode', await p.evaluate(() => engine.device.lite && engine.terrain.N === 2048), 'estimated GPU MB ' + await p.evaluate(() => engine.telemetry().gpuMemMB));
+  const c = await p.context().newCDPSession(p), T = (type, pts) => c.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], id) => ({ x, y, id })) }), a = await at(), dist = (u, v) => Math.hypot(...u.map((q, i) => q - v[i]));
+  await T('touchStart', [[200, 420]]); for (let i = 1; i <= 8; i++) { await T('touchMove', [[200 + i * 12, 420]]); await p.waitForTimeout(16); } await T('touchEnd', []); await p.waitForTimeout(900); const d = await at(); check('one finger turns', dist(a, d) > 100, dist(a, d).toFixed(0) + ' m');
+  await T('touchStart', [[170, 420], [220, 420]]); for (let i = 1; i <= 8; i++) { await T('touchMove', [[170 - i * 8, 420], [220 + i * 8, 420]]); await p.waitForTimeout(16); } await T('touchEnd', []); await p.waitForTimeout(900); const e = await at(); check('pinch zooms', Math.hypot(e[0], e[2]) < Math.hypot(d[0], d[2]) - 50, `${Math.hypot(d[0], d[2]).toFixed(0)} -> ${Math.hypot(e[0], e[2]).toFixed(0)} m from the summit`);
+  await p.screenshot({ path: dir + '/phone.jpg', quality: 90, type: 'jpeg' }); await p.getByRole('button', { name: 'Environment', exact: true }).tap(); await p.waitForTimeout(600); await p.screenshot({ path: dir + '/phone-panel.jpg', quality: 90, type: 'jpeg' }); check('no sideways scroll', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+};
+const desk = async () => {
+  const p = await open({ viewport: { width: 1280, height: 720 } }), q = () => p.evaluate(() => engine.quality); const s = await q();
+  await p.evaluate(() => { engine.perf.targetMs = .5; }); await p.waitForFunction("engine.quality==='low'", null, { timeout: 30000 }).catch(() => {}); check('Auto steps down when slow', await q() === 'low', s + ' -> ' + await q());
+  await p.evaluate(() => { engine.perf.targetMs = 200; }); await p.waitForTimeout(6000); check('Auto does not bounce back', await q() === 'low'); await p.evaluate(() => { engine.perf.targetMs = 15.2; engine.setQuality('auto'); });
+  await p.getByRole('button', { name: 'Full screen' }).click(); await p.waitForTimeout(500); check('full screen on', await p.evaluate(() => !!document.fullscreenElement)); await p.keyboard.press('f'); await p.waitForTimeout(500); check('full screen off', await p.evaluate(() => !document.fullscreenElement));
+  await p.evaluate(() => engine.renderer.getContext().getExtension('WEBGL_lose_context').loseContext()); await p.waitForTimeout(400); check('context loss is explained', await p.locator('.lost button').isVisible());
+};
+await phone().catch((e) => check('phone', false, e.message)); await desk().catch((e) => check('desktop', false, e.message)); await b.close(); process.exit(bad ? 1 : 0);

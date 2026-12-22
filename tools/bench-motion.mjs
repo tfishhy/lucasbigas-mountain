@@ -1,0 +1,9 @@
+// Frame pacing while the camera and the sun move, in Auto quality. node tools/bench-motion.mjs [--url http://localhost:4173/]
+import { chromium } from 'playwright-core';
+const i = process.argv.indexOf('--url'), url = i > 0 ? process.argv[i + 1] : 'http://localhost:4173/';
+const b = await chromium.launchPersistentContext(process.env.TEMP + '/fitz-roy-tools', { viewport: { width: 1920, height: 1080 }, channel: 'chrome', headless: true, args: ['--use-angle=d3d11', '--ignore-gpu-blocklist', '--enable-gpu'] });
+const p = await b.newPage(); p.on('pageerror', (e) => console.log('PAGEERROR ' + e.message)); const t0 = Date.now(); await p.goto(url); await p.waitForFunction('window.engine?.loading.ready', null, { timeout: 110000 }); console.log('ready after', ((Date.now() - t0) / 1000).toFixed(1), 's');
+const run = (name, act) => p.evaluate(async ([name, act]) => { const e = engine; new Function('engine', act)(e); await new Promise((r) => setTimeout(r, 1500)); const f = [], g = [], sc = []; let l = performance.now(); const end = l + 9000; while (performance.now() < end) { e.perf.gpuMs = e.perf.gpuMs; await new Promise(requestAnimationFrame); const n = performance.now(); f.push(n - l); l = n; g.push(e.perf.gpuMs); sc.push(e.perf.scale); } const Q = (a, x) => [...a].sort((m, n) => m - n)[Math.min(a.length - 1, Math.floor(a.length * x))].toFixed(1);
+  return `${name.padEnd(16)} avg ${(1000 * f.length / f.reduce((a, c) => a + c, 0)).toFixed(0)} fps  frame median ${Q(f, .5)}  p95 ${Q(f, .95)}  p99 ${Q(f, .99)}  max ${Q(f, 1)} ms  over 33 ms: ${f.filter((x) => x > 33.4).length}  gpu(avg) ${Q(g, .5)}  scale min ${Math.min(...sc).toFixed(2)}`; }, [name, act]);
+console.log(await run('opening', '')); console.log(await run('valley shot', "engine.applyPreset('morning');engine.camera.setShot('valley')")); console.log(await run('reveal shot', "engine.camera.setShot('reveal')")); console.log(await run('sun moving', "engine.applyPreset('golden')"));
+await b.close();
