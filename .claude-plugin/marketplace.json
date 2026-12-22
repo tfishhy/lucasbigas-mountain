@@ -1,0 +1,7 @@
+{
+  "name": "monte-fitz-roy",
+  "owner": { "name": "tfishhy" },
+  "plugins": [
+    { "name": "mountain-maker", "source": "./plugin", "description": "Name a mountain and Claude builds it as an explorable 3D website from free satellite data." }
+  ]
+}
