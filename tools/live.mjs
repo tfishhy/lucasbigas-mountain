@@ -1,0 +1,5 @@
+// Does the published site draw? node tools/live.mjs <url> <out.jpg>
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=d3d11', '--ignore-gpu-blocklist', '--enable-gpu'] }), p = await b.newPage({ viewport: { width: 1280, height: 720 } }); const bad = new Set(); p.on('response', (r) => { if (r.status() >= 400) bad.add(r.status() + ' ' + r.url()); }); p.on('pageerror', (e) => bad.add(e.message)); p.on('console', (m) => { if (m.type() === 'error') bad.add(m.text().replace(/\s+/g, ' ').slice(0, 160)); });
+const t = Date.now(); await p.goto(process.argv[2]); await p.waitForFunction("window.engine?.loading.ready || /could not|cannot/i.test(window.engine?.loading.label ?? '')", null, { timeout: 80000 }).catch(() => {}); await p.waitForTimeout(3500);
+console.log(process.argv[2], ((Date.now() - t) / 1000).toFixed(1) + ' s', await p.evaluate(() => JSON.stringify({ ready: engine.loading.ready, label: engine.loading.label, calls: engine.renderer.info.render.calls })), [...bad].slice(0, 3)); await p.screenshot({ path: process.argv[3], type: 'jpeg', quality: 85 }); await b.close();

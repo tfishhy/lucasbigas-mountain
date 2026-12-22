@@ -3,7 +3,7 @@
 A real-time 3D reconstruction of Monte Fitz Roy (Cerro Chaltén) in Patagonia, built from satellite elevation, satellite images and
 photographs. It runs in the browser: TypeScript, React, three.js and hand-written GLSL, with a Python pipeline for the terrain.
 
-**[Open it live](https://monte-fitz-roy.vercel.app)**
+**[Open it live](https://lucasbigas-mountain.vercel.app)**
 
 ![Flying around Monte Fitz Roy](docs/media/demo.gif)
 
@@ -42,8 +42,8 @@ More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Built with AI assistance (
 There is a Claude Code plugin for this. It takes a peak name and builds the scene from free satellite data:
 
 ```
-/plugin marketplace add tfishhy/monte-fitz-roy
-/plugin install mountain-maker@monte-fitz-roy
+/plugin marketplace add tfishhy/lucasbigas-mountain
+/plugin install mountain-maker@lucasbigas-mountain
 ```
 
 Then say "add Mount Assiniboine", or whichever peak you like. Without Claude: `python pipeline/mountain.py "Mount Assiniboine"`.
@@ -89,7 +89,7 @@ GPU milliseconds, median of fixed views; 16.7 ms is 60 fps.
 
 High was measured at 1728x972 for the first four views (7.8, 8.7, 10.0, 9.7 ms) before it was raised to full resolution.
 With the camera moving in Auto quality: 82 to 100 fps on average, 99 % of frames under 20 ms, with an occasional single frame of 35 to 45 ms.
-The terrain shader was restructured after these runs to compile faster; its cost in spot checks did not change. No other hardware has been tested.
+The terrain shader and close-up rocks were changed after these runs; their cost in spot checks did not change. No other hardware has been tested.
 Repeat with `node tools/bench.mjs` and `node tools/bench-motion.mjs` while `npm run preview` is running (they use installed Chrome).
 
 Phones are supported and touch was tested in an emulated phone on a desktop GPU. No real phone has been tested yet.

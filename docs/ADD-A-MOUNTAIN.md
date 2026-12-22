@@ -8,8 +8,8 @@ and writes the places, light and camera moves.
 ## With Claude Code
 
 ```
-/plugin marketplace add tfishhy/monte-fitz-roy
-/plugin install mountain-maker@monte-fitz-roy
+/plugin marketplace add tfishhy/lucasbigas-mountain
+/plugin install mountain-maker@lucasbigas-mountain
 ```
 
 Then say, for example, "add Mount Assiniboine". Claude sets up the project, runs the pipeline, checks the result and tunes it with you.

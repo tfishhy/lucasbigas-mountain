@@ -13,8 +13,8 @@ Only Fitz Roy itself has been built end to end so far. Expect rough edges on oth
 If the current folder has `pipeline/mountain.py`, use it. Otherwise ask where to put it, then:
 
 ```
-git clone --depth 1 https://github.com/tfishhy/monte-fitz-roy
-cd monte-fitz-roy
+git clone --depth 1 https://github.com/tfishhy/lucasbigas-mountain
+cd lucasbigas-mountain
 npm install
 python -m pip install numpy scipy pillow rasterio pyproj numba
 ```

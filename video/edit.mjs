@@ -1,6 +1,6 @@
 // Titles (drawn by Chrome in the app's typeface), cut, grade-free assembly and sound. node video/edit.mjs [site address]
 import { chromium } from 'playwright-core'; import { readFileSync, mkdirSync } from 'node:fs'; import { spawnSync } from 'node:child_process'; import { SHOTS, BAR } from './shots.mjs';
-const site = process.argv[2] ?? 'monte-fitz-roy.vercel.app', T = {}; let t = 0; for (const s of SHOTS) { T[s.id] = [t, t += s.bars * BAR]; } const total = t;
+const site = process.argv[2] ?? 'lucasbigas-mountain.vercel.app', T = {}; let t = 0; for (const s of SHOTS) { T[s.id] = [t, t += s.bars * BAR]; } const total = t;
 const small = (h) => `<p class="s">${h}</p>`, cards = [
   { id: 'open', from: 1.2, to: 6.3, html: '<div class="a"><h1>Monte Fitz Roy</h1><h2>Cerro Chaltén, Patagonia</h2></div>' },
   { id: 'lake', html: small('Real elevation and satellite data') }, { id: 'wall', html: small('Rock walls shaped from photographs') }, { id: 'forest', html: small('Forests where they really grow') },
