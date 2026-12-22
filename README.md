@@ -3,7 +3,7 @@
 A real-time 3D reconstruction of Monte Fitz Roy (Cerro Chaltén) in Patagonia, built from satellite elevation, satellite images and
 photographs. It runs in the browser: TypeScript, React, three.js and hand-written GLSL, with a Python pipeline for the terrain.
 
-**[Open it live](https://lucasbigas-mountain.vercel.app)**
+**[Open it live](https://lucasbigas-mountain.vercel.app)** · [Watch the 30 second demo](video/fitz-roy-demo.mp4)
 
 ![Flying around Monte Fitz Roy](docs/media/demo.gif)
 
