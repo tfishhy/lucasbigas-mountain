@@ -1,0 +1,10 @@
+node_modules
+dist
+/data/
+shots
+video/out
+.impeccable
+.vercel
+.env*
+__pycache__
+*.log

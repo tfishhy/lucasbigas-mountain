@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.gz binary
+*.ptex binary
+*.mp4 binary
